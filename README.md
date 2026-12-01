@@ -1,5 +1,5 @@
 # Sistema de Cadastro
 
-Sistema de Cadastro de Clientes e Produtos.
+Versão 1.0
 
-Projeto desenvolvido para praticar Git e GitHub.
+Sistema de Cadastro de Clientes e Produtos.
