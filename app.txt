@@ -1,4 +1,5 @@
 Sistema de Cadastro de Clientes
 
 Funcionalidades:
-- Sistema inicial
+- Cadastro de clientes
+- Listagem de clientes
